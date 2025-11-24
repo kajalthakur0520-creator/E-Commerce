@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="d-flex align-items-center justify-content-center pb-5">
         <div className="col-md-6">
           <h1 className="mb-3 mb-md-0">
-            Made with ❤️ by
+            Made with ❤️ by Kajal Thakur
             <a href="https://technoboot.co/">
               <img
                 src="https://p15e3a.n3cdn1.secureserver.net/wp-content/uploads/2023/07/logo11-1.png?time=1720672318"
